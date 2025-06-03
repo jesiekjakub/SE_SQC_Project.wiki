@@ -1,0 +1,4 @@
+## Observations and areas of improvement: <br>
+* Initially, we used only labels from Github Issues to display the progress of a task. However, it turned out to be really difficult to trace the progress using this tool. That is why we decided to switch with this functionality to Github Projects. In the new sprint, we want to start using this tool from the start.
+* Initially, we didn't assign all issues to developers. That created a confusion during the sprint. In this sprint, we will assign the tasks at the very beginning.
+* During the #1 Sprint, we didn't manage time properly. Everyone declared the number of hours he could work but didn't declare the exact dates when he had time. That made some members wait until others finished their job. In this sprint, we will assign deadlines to issues to avoid this.
